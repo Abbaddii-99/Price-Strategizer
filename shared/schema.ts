@@ -9,6 +9,8 @@ export const projects = pgTable("projects", {
   id: serial("id").primaryKey(),
   name: text("name").notNull(),
   description: text("description").notNull(), // The "Idea"
+  currency: text("currency").default("USD").notNull(), // EGP, USD, etc.
+  language: text("language").default("en").notNull(), // en, ar
   createdAt: timestamp("created_at").defaultNow(),
 });
 
